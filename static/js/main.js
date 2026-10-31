@@ -142,17 +142,58 @@ $(function() {
       catch (e) { return value; }
     }
 
-  // Restore saved checkbox state
-  var tags = store.get('{{ site.domain }}');
-  if (!Array.isArray(tags)) {
-    tags = [];
-    [filter1, filter2, filter3].forEach(function(group) {
-      group.forEach(function(item) {
-        if (item.default) {
-          tags.push(item.tag);
-        }
+    var pairs = window.location.search.slice(1).split('&');
+
+    for (var i = 0; i < pairs.length; i++) {
+      var pair = pairs[i].split('=');
+      var key = pair.shift();
+
+      if (decodeQueryComponent(key) === name) {
+        return pair.join('=').split(',').map(decodeQueryComponent);
+      }
+    }
+
+    return null;
+  }
+
+  function readSelectionFromUrl() {
+    var found = false;
+    var selected = { domain: [], type: [], rank: [] };
+    Object.keys(filterGroups).forEach(function(group) {
+      var names = getQueryParamParts(group);
+      if (names === null) return;
+
+      found = true;
+
+      names.forEach(function(name) {
+        var tag = nameToTag[name];
+        if (tag) addUnique(selected[group], tag);
       });
     });
+    return found ? selected : null;
+  }
+
+  var initialSelection = readSelectionFromUrl();
+  var initialTags;
+  if (initialSelection) {
+    initialTags = [];
+    Object.keys(initialSelection).forEach(function(group) {
+      initialSelection[group].forEach(function(tag) {
+        initialTags.push(tag);
+      });
+    });
+  } else {
+    initialTags = store.get('{{ site.domain }}');
+    if (!Array.isArray(initialTags)) {
+      initialTags = [];
+      Object.keys(filterGroups).forEach(function(group) {
+        filterGroups[group].forEach(function(item) {
+          if (item.default) {
+            initialTags.push(item.tag);
+          }
+        });
+      });
+    }
   }
 
   for (var i = 0; i < all_tags.length; i++) {
