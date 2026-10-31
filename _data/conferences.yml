@@ -34,9 +34,10 @@
 
 
 # Security and Privacy
+  
 - name: S&P (Oakland)
   year: 2027
-  date: TBA
+  date: May 17-20
   description: IEEE Symposium on Security and Privacy
   link: https://sp2027.ieee-security.org/
   dblp: https://dblp.org/db/conf/sp/index.html
@@ -111,13 +112,13 @@
 
 - name: Euro S&P
   description: IEEE European Symposium on Security and Privacy
-  year: 2026
+  year: 2027
   comment: Abstract registration required (1 week before deadline AoE).
-  link: https://eurosp2026.ieee-security.org/
+  link: https://eurosp2027.ieee-security.org/
   dblp: https://dblp.org/db/conf/eurosp/index.html
-  deadline: ["2025-11-20 23:59"]
-  date: "July 6 - 10"
-  place: Lisbon, Portugal
+  deadline: ["2026-12-02 23:59"]
+  date: "July 5 - 9"
+  place: Madrid, Spain
   tags: [SEC, PRIV, CONF, CORE-A]
   
 - name: CSF
@@ -126,7 +127,7 @@
   link: https://www.ieee-security.org/TC/CSF2027/
   dblp: https://dblp.org/db/conf/csfw/index.html
   deadline:
-    - "2026-08-08 23:59"
+    - "2026-08-03 23:59"
     - "2026-10-15 23:59"
     - "2027-01-28 23:59"
   date: TBA
@@ -157,12 +158,12 @@
 
 - name: IFIP SEC
   description: IFIP International Information Security and Privacy Conference
-  year: 2026
+  year: 2027
   link: https://ifipsec.org/cfp.html
   dblp: https://dblp.org/db/conf/sec/index.html
-  deadline: ["2025-12-19 23:59"]
-  date: June 9 - 11
-  place: Perth, Australia
+  deadline: ["2026-12-15 23:59"]
+  date: June 14 - 16
+  place: Linköping, Sweden
   tags: [SEC, CONF, CORE-B]
 
 - name: ISC
@@ -196,13 +197,15 @@
   tags: [SEC, PRIV, CRYPTO, CONF, CORE-B]
 
 - name: SecureComm
-  year: 2026
-  date: July 21-24
-  description: International Conference on Security and Privacy in Communication Networks
-  link: https://securecomm.eai-conferences.org/2026/
+  year: 2027
+  date: October 15-18
+  description: EAI International Conference on Security and Privacy in Communication Networks​
+  link: https://securecomm.eai-conferences.org/2027/
   dblp: https://dblp.org/db/conf/securecomm/index.html
-  deadline: ["2026-01-15 23:59"]
-  place: Lancaster, United Kingdom
+  deadline:
+    - "2027-02-01 23:59"
+    - "2027-04-15 23:59"
+  place: Hefei, China
   tags: [SEC, CONF, CORE-C]
 
 - name: SSS
@@ -217,6 +220,17 @@
   date: October 9-11
   place: Gothenburg, Sweden
   tags: [SEC, CONF, CORE-C]
+
+- name: DFC Europe
+  description: Digital Forensics Conference Europe
+  year: 2027
+  link: https://dfrws.org/conferences/dfceurope2027/
+  dblp: https://dblp.org/db/conf/dfrws/index.html
+  deadline: ["2026-10-09 23:59"]
+  comment: Abstract and title registration required by October 2, 2026 (AoE). Deadline extended.
+  date: March 30-April 2
+  place: Edinburgh, Scotland
+  tags: [SEC, CONF, OTHERS]
 
 # Privacy
 
@@ -259,22 +273,21 @@
   
 - name: PrivaCI
   description: The Annual Symposium on Applications of Contextual Integrity
-  year: 2026
-  link: https://privaci.info/symposium/2026/cfp.html
-  deadline: ["2026-02-13 23:59"]
-  date: June 24-25
-  place: Urbana-Champaign, USA
+  year: 2027
+  link: https://privaci.info/symposium/2027/cfp.html
+  deadline: ["2027-03-05 23:59"]
+  date: June 10-11
+  place: Quebec City, Canada
   tags: [PRIV, CONF, OTHERS, USEC]
 
 - name: PST
   description: Annual International Conference on Privacy, Security, and Trust
-  year: 2026
-  link: https://pstnet.ca/pst2026
+  year: 2027
+  link: https://pstnet.ca/pst2027
   dblp: https://dblp.org/db/conf/pst/index.html
-  deadline: ["2026-04-28 23:59"]
-  comment: Co-located with SAC 2026.
-  date: August 26-28
-  place: Ottawa, Canada
+  deadline: ["2027-04-10 23:59"]
+  date: August 25-27
+  place: Sheffield, UK
   tags: [SEC, PRIV, CONF, CORE-C]
 
 - name: APF
@@ -336,7 +349,7 @@
   year: 2027
   link: https://fc27.ifca.ai/
   dblp: https://dblp.org/db/conf/fc/index.html
-  deadline: ["2026-09-17 23:59"]
+  deadline: ["2026-09-24 23:59"]
   date: February 8–12
   place: Barbados
   tags: [SEC, CRYPTO, CONF, CORE-A]
@@ -367,7 +380,7 @@
   year: 2027
   link: https://pkc.iacr.org/2027/
   dblp: https://dblp.org/db/conf/pkc/index.html
-  deadline: ["2026-08-03 23:59"]
+  deadline: ["2026-08-16 23:59"]
   date: March 1-4
   place: Taipei, Taiwan
   tags: [CRYPTO, CONF, CORE-B]
@@ -384,24 +397,24 @@
 
 - name: SECRYPT
   description: International Conference on Security and Cryptography
-  year: 2026
+  year: 2027
   link: https://secrypt.scitevents.org
   dblp: https://dblp.org/db/conf/secrypt/index.html
   deadline:
-     - "2026-03-03 23:59"
-     - "2026-04-16 23:59"
-  date: July 16-18
-  place: Porto, Portugal
+     - "2027-02-16 23:59"
+     - "2027-03-25 23:59"
+  date: July 20-22
+  place: Rome, Italy
   tags: [SEC, CRYPTO, CONF, CORE-C]
 
 - name: AfricaCrypt
   description: International Conference on Cryptography Africa
-  year: 2026
-  link: https://www.africacrypt2026.tn/
+  year: 2027
+  link: https://africacrypt2027.ci/call-for-papers
   dblp: https://dblp.org/db/conf/africacrypt/index.html
-  deadline: ["2026-03-01 23:59"]
-  date: July 08-10
-  place: Hammamet, Tunisia
+  deadline: ["2027-01-15 23:59"]
+  date: July 7-9
+  place: "Abidjan, Côte d'Ivoire"
   tags: [CRYPTO, CONF, OTHERS]
 
 # Don't delete Latincrypt since it is often once every few years
@@ -419,7 +432,7 @@
 - name: FSE
   description: IACR Transactions on Symmetric Cryptology
   year: 2027
-  link: https://tosc.iacr.org/
+  link: https://fse.iacr.org/2027/
   dblp: https://dblp.org/db/journals/tosc/index.html
   deadline:
     - "%Y-03-01 23:59"
@@ -427,8 +440,8 @@
     - "%Y-09-01 23:59"
     - "%Y-11-23 23:59"
   comment: Rolling deadline every quarter
-  date: TBD
-  place: TBD
+  date: May 24-28
+  place: Maastricht, Netherlands
   tags: [CRYPTO, CONF, CORE-B, JRN]
 
 - name: CHES
@@ -442,9 +455,21 @@
     - "%y-01-15 23:59"
     - "%y-04-15 23:59"
   comment: Rolling deadline every quarter
-  date: TBD
-  place: TBD
+  date: September 6–9
+  place: Cancún, Mexico
   tags: [CRYPTO, CONF, JRN, CORE-A]
+
+- name: CiC
+  description: IACR Communications in Cryptology
+  year: 2026
+  link: https://cic.iacr.org/page/callforpapers
+  deadline:
+    - "2026-02-02 23:59"
+    - "2026-05-04 23:59"
+    - "2026-07-27 23:59"
+    - "2026-10-26 23:59"
+  comment: "Volume 3, 2026"
+  tags: [CRYPTO, JRN]
 
 - name: C&C
   description: IMA International Conference on Cryptography and Coding
@@ -484,6 +509,7 @@
   dblp: https://dblp.org/db/conf/sac/index.html
   deadline: ["2026-10-02 23:59"]
   date: April 5-9
+  timezone: Etc/GMT+5
   place: Gwangju, South Korea
   tags: [SEC, CONF, OTHERS]
 
@@ -522,26 +548,27 @@
 
 - name: DIMVA
   description: The Conference on Detection of Intrusions and Malware & Vulnerability Assessment
-  year: 2026
-  link: https://www.dimva.org/dimva2026/
+  year: 2027
+  link: https://www.dimva.org/dimva2027/
   dblp: https://dblp.org/db/conf/dimva/index.html
   deadline:
-    - "2025-12-03 23:59"
-    - "2026-02-11 23:59"
-  date: July 01-03
-  place: Chania, Greece
+    - "2026-12-10 23:59"
+    - "2027-02-18 23:59"
+  comment: Abstract registration required (1 week before deadline AoE).
+  date: June 30 - July 2
+  place: Enschede, The Netherlands
   tags: [SEC, CONF, CORE-B]
 
 - name: SACMAT
   description: ACM Symposium on Access Control Models and Technologies
-  year: 2026
-  link: https://www.sacmat.org/2026/
+  year: 2027
+  link: https://www.sacmat.org/2027/
   dblp: https://dblp.org/db/conf/sacmat/index.html
   deadline: 
-    - "2025-10-27 23:59"
-    - "2026-03-06 23:59"
-  date: July 8-10
-  place: Waterloo, Canada
+    - "2026-11-04 23:59"
+    - "2027-02-12 23:59"
+  date: July 19-21
+  place: Durham, England, United Kingdom
   tags: [CRYPTO, SEC, CONF, PRIV, CORE-C]
 
 - name: ARES
@@ -557,13 +584,13 @@
 
 - name: CODASPY
   description: ACM Conference on Data and Application Security and Privacy
-  year: 2026
-  link: http://www.codaspy.org/2026/
+  year: 2027
+  link: http://www.codaspy.org/2027/
   dblp: https://dblp.org/db/conf/codaspy/index.html
-  deadline: ["2026-01-02 23:59"]
+  deadline: ["2026-11-23 23:59"]
   comment: Abstract registration required (1 week before deadline AoE).
-  date: June 23-25
-  place: Frankfurt am Main, Germany
+  date: June 14-17
+  place: Fort Collins, CO, USA
   tags: [CRYPTO, SEC, CONF, PRIV, OTHERS]
 
 - name: DBSec
@@ -581,7 +608,7 @@
   year: 2027
   link: https://acmweb2027.org/
   dblp: https://dblp.org/db/conf/www/index.html
-  deadline: ["2026-10-18 23:59"]
+  deadline: ["2026-10-25 23:59"]
   comment: Abstract registration required (1 week before deadline AoE).
   date: May 10-14
   place: Dublin, Ireland
@@ -608,25 +635,36 @@
   tags: [SEC, PRIV, CONF, OTHERS]
 
 - name: PAM
-  year: 2026
-  date: "March 23-25"
+  year: 2027
+  date: "March 22-24"
   description: Passive and Active Measurement Conference
   dblp: https://dblp.org/db/conf/pam/index.html
-  link: https://pam2026.at/
-  deadline: ["2025-10-08 23:59"]
+  link: https://pam2027.furg.br/
+  deadline: ["2026-11-06 23:59"]
   comment: Abstract registration required (1 week before deadline AoE).
   place: Virtual
   tags: [SEC, PRIV, CONF, CORE-B]
 
 - name: VehicleSec
   description: USENIX Symposium on Vehicle Security and Privacy
-  year: 2026
-  link: https://www.usenix.org/conference/vehiclesec26
+  year: 2027
+  link: https://www.usenix.org/conference/vehiclesec27
   dblp: https://dblp.org/db/conf/vehiclesec/index.html
-  comment: Co-located with USENIX Security 2026
-  deadline: ["2026-02-24 23:59"]
-  date: August 10-11
-  place: Baltimore, USA
+  comment: Co-located with USENIX Security 2027
+  deadline:
+    - "2026-12-15 23:59"
+    - "2027-03-11 23:59"
+  date: August 9-10
+  place: Denver, CO, USA
+  tags: [SEC, PRIV, CONF, OTHERS]
+
+- name: SAIS
+  description: USENIX Conference on Secure Agentic-AI Systems
+  year: 2027
+  link: https://www.usenix.org/conference/sais27
+  deadline: ["2027-02-04 23:59"]
+  date: June 7–8
+  place: Santa Clara, CA, USA
   tags: [SEC, PRIV, CONF, OTHERS]
 
 - name: NCA
@@ -660,16 +698,16 @@
   tags: [SEC, PRIV, CONF, CORE-C]
 
 - name: IMC
-  year: 2026
+  year: 2027
   description: ACM Internet Measurement Conference
-  link: https://conferences.sigcomm.org/imc/2026/
+  link: https://conferences.sigcomm.org/imc/2027/
   dblp: https://dblp.org/db/conf/imc/index.html
   deadline:
-    - "2025-11-20 23:59"
-    - "2026-04-29 23:59"
+    - "2026-11-17 23:59"
+    - "2027-04-07 23:59"
   comment: Abstract registration required (1 week before deadline AoE).
-  date: November 3-6
-  place: Karlsruhe, Germany
+  date: October 25-29
+  place: Atlanta, GA, USA
   tags: [SEC, PRIV, CONF, CORE-A]
 
 - name: HOST
@@ -729,6 +767,16 @@
   place: NYC, USA
   tags: [SEC, CONF, OTHERS]
 
+- name: ISDFS
+  description: International Symposium on Digital Forensics and Security
+  year: 2027
+  link: https://www.isdfs.org/2027/
+  dblp: https://dblp.org/db/conf/isdfs/index.html
+  deadline: ["2027-01-31 23:59"]
+  date: March 25-26
+  place: San Jose, CA, USA
+  tags: [SEC, PRIV, CONF, OTHERS]
+
 # Software Engineering (Research Track only)
 - name: ICSE
   description: IEEE/ACM International Conference on Software Engineering
@@ -761,11 +809,12 @@
 
 - name: ISSTA
   description: ACM SIGSOFT International Symposium on Software Testing and Analysis
-  year: 2026
-  link: https://conf.researchr.org/home/issta-2026
-  deadline: ["2026-01-29 23:59"]
-  date: October 3 - 9
-  place: Oakland, CA, USA
+  year: 2027
+  link: https://conf.researchr.org/home/issta-2027
+  deadline: ["2027-01-11 23:59"]
+  comment: Mandatory abstract submission deadline January 8, 2027 (AoE).
+  date: September 7 - 10
+  place: Singapore
   tags: [SEC, CONF, CORE-A]
 
 # Others, less frequently updated
@@ -801,11 +850,11 @@
 
 - name: NSS-SocialSec
   description: International Conference on Network and System Security and International Symposium on Security and Privacy in Social Networks and Big Data
-  year: 2024
-  link: http://nsclab.org/nss-socialsec2024/index.html
-  deadline: ["2024-07-01 23:59"]
-  date: Nov 20-22
-  place: Abu Dhabi, UAE
+  year: 2026
+  link: https://nsclab.org/nss2026/
+  deadline: ["2026-09-30 23:59"]
+  date: October 30 - November 1
+  place: Hangzhou, China
   tags: [SEC, PRIV, CRYPTO, CONF, OTHERS]
 
 - name: IMF
@@ -848,22 +897,22 @@
 
 - name: ACISP
   description: Australasian Conference on Information Security and Privacy
-  year: 2026
+  year: 2027
   link: https://acisp.org/
   deadline:
-    - "2025-11-27 23:59"
-    - "2026-02-26 23:59"
-  date: July 6-9
-  place: Perth, Australia
+    - "2026-11-30 23:59"
+    - "2027-03-01 23:59"
+  date: July 7-10
+  place: Melbourne, Australia
   tags: [SEC, PRIV, CONF, OTHERS]
 
 - name: ITASEC
   description: Italian Conference on Cybersecurity
-  year: 2025
+  year: 2027
   link: https://itasec.it/
-  deadline: ["2024-12-09 23:59"]
-  date: February 3-8
-  place: Bologna, IT
+  deadline: ["2026-10-30 23:59"]
+  date: February 8-12
+  place: Siena, Tuscany, Italy
   tags: [SEC, CONF, OTHERS]
 
 - name: ICSC
@@ -876,15 +925,14 @@
   tags: [SEC, CONF, OTHERS]
 
 - name: ICICS
-  year: 2026
+  year: 2027
   date: October 27-30
   description: International Conference on Information and Communications Security
-  link: https://sulab-sever.u-aizu.ac.jp/icics2026/index.html
+  link: https://icics2027.github.io/ICICS-bot/
   deadline:
-    - "2026-02-28 23:59"
-    - "2026-05-23 23:59"
-  timezone: Asia/Tokyo
-  place: Fukui, Japan
+    - "2027-02-28 23:59"
+    - "2027-05-30 23:59"
+  place: Chengdu, China
   tags: [SEC, PRIV, CONF, CORE-C]
 
 - name: SaTML
@@ -893,6 +941,7 @@
   description: IEEE Conference on Secure and Trustworthy Machine Learning
   link: https://satml.org/
   deadline: ["2026-09-29 23:59"]
+  comment: Abstract registration required (1 week before deadline AoE).
   place: Reykjavik, Iceland
   tags: [SEC, PRIV, CONF, OTHERS]
 
@@ -900,7 +949,7 @@
   year: 2026
   description: Nordic Conference on Secure IT Systems
   link: http://nordsec2026.dk/
-  deadline: ["2026-08-17 23:59"]
+  deadline: ["2026-08-27 23:59"]
   date: "November 11-12"
   place: Aarhus, Denmark
   tags: [SEC, PRIV, CONF, CORE-C]
@@ -918,9 +967,10 @@
   year: 2026
   description: IEEE International Conference on Trust, Privacy and Security in Intelligent Systems, and Applications
   link: https://tps.ieee-cs.org/2026/call-for-papers/
+  dblp: https://dblp.org/db/conf/tpsisa/index.html
   deadline:
     - "2026-06-15 23:59"
-    - "2026-08-15 23:59"
+    - "2026-08-22 23:59"
   date: "November 4-6"
   place: San Jose, CA, USA
   tags: [SEC, PRIV, CONF, OTHERS]
@@ -931,7 +981,7 @@
   link: https://risc.ieee-cs.org/2026/call-for-papers/
   deadline:
     - "2026-06-15 23:59"
-    - "2026-08-15 23:59"
+    - "2026-08-22 23:59"
   date: "November 4-6"
   place: San Jose, CA, USA
   tags: [SEC, CONF, OTHERS]
@@ -1023,14 +1073,14 @@
 
 - name: CIMSS
   description: International Workshop on Critical Infrastructure and Maritime Systems Security
-  year: 2026
-  link: https://cimss2026.github.io/
+  year: 2027
+  link: https://cimss2027.github.io/
   deadline:
-    - "2026-01-30 23:59"
-    - "2026-03-22 23:59"
-  comment: In conjunction with ACNS
-  date: June 22-25
-  place: Stony Brook University, NY, USA
+    - "2026-12-18 23:59"
+    - "2027-03-05 23:59"
+  comment: In conjunction with ACNS 2027
+  date: June 28 - July 1
+  place: Royal Holloway, Egham, UK
   tags: [SEC, SHOP, OTHERS]
 
 - name: ACNS-ISC
@@ -1116,12 +1166,12 @@
 
 - name: ICSS
   description: Industrial Control System Security Workshop
-  year: 2024
-  link: https://www.acsac.org/2024/workshops/icss/
-  deadline: ["2024-09-12 23:59"]
+  year: 2026
+  link: https://www.acsac.org/2026/workshops/icss/
+  deadline: ["2026-08-28 23:59"]
   comment: In conjunction with ACSAC
-  date: December 10
-  place: Waikiki, Hawaii, USA
+  date: December 8
+  place: Los Angeles, California, USA
   tags: [SEC, SHOP, OTHERS]
 
 - name: WEB3SEC
@@ -1138,7 +1188,7 @@
   description: Workshop on Recent Advances in Resilient and Trustworthy MAchine learning-driveN systems
   year: 2026
   link: https://artman-workshop.gitlab.io/
-  deadline: ["2026-08-31 23:59"]
+  deadline: ["2026-09-15 23:59"]
   comment: In conjunction with ACSAC
   date: December 8
   place: Los Angeles, CA, USA
@@ -1205,13 +1255,13 @@
 
 - name: SpaceSec
   description: Workshop on the Security of Space and Satellite Systems
-  year: 2026
+  year: 2027
   link: https://spacesec.info/
   comment: Co-located with NDSS Symposium
   deadline:
-    - "2025-11-16 23:59"
-  date: February 23
-  place: San Diego, California, USA
+    - "2026-12-06 23:59"
+  date: March 22-26
+  place: Seoul, South Korea
   tags: [SEC, PRIV, CRYPTO, SHOP, OTHERS]
 
 - name: MADWeb
@@ -1506,12 +1556,12 @@
 
 - name: PQCrypto
   description: International Conference on Post-Quantum Cryptography
-  year: 2026
-  link: https://pqcrypto2026.irisa.fr/
-  deadline: ["2025-11-07 23:59"]
-  comment: Initial submission with abstract required Oct 31st.
-  date: April 14-16
-  place: Saint-Malo, France
+  year: 2027
+  link: https://pqcrypto2027.ca/
+  deadline: ["2026-11-24 23:59"]
+  comment: Abstract registration required (1 week before deadline AoE).
+  date: May 12-14
+  place: Waterloo, Canada
   tags: [CRYPTO, CONF]
 
 - name: WAITI
@@ -1556,11 +1606,11 @@
 
 - name: WEIS
   description: Workshop on the Economics of Information Security
-  year: 2025
-  link: http://kmlabcw.iis.u-tokyo.ac.jp/weis/2025/
-  deadline: ["2025-01-31 23:59"]
-  date: June 23-25
-  place: Tokyo, Japan
+  year: 2027
+  link: https://weis2027.econinfosec.org/
+  deadline: ["2027-01-21 23:59"]
+  date: June 16-17 or June 30-July 1 (tentative)
+  place: Munich, Germany
   tags: [SEC, PRIV, SHOP, OTHERS]
 
 - name: SeRIM
@@ -1670,7 +1720,7 @@
 - name: B4TI
   description: International Workshop on Blockchain for Decentralized Trust and Digital Identity
   year: 2026
-  link: https://bcca-conference.org/2026/Workshops/b4ti.php
+  link: https://bcca-conference.org/2026/Workshops/B4TI.php
   deadline: ["2026-08-31 23:59"]
   comment: Co-located with BCCA 2026
   date: November 16-20
@@ -1789,10 +1839,10 @@
 
 - name: ACSW
   description: Workshop on Automotive Cyber-Security
-  year: 2025
+  year: 2026
   comment: Co-Located with IEEE European Symposium on Security and Privacy
   link: https://acsw.unimore.it/
-  deadline: ["2026-3-12 23:59"]
+  deadline: ["2026-03-19 23:59"]
   date: July 10
   place: Lisbon, Portugal
   tags: [SEC, PRIV, SHOP, OTHERS]
@@ -2165,3 +2215,14 @@
   date: October 9-11, 2026
   place: New York City, USA
   tags: [SEC, SHOP, OTHERS]
+
+- name: AIDC
+  description: Workshop on Agentic AI in Offensive and Defensive Cyber Operations
+  year: 2026
+  link: https://aidcworkshop.github.io/
+  deadline: ["2026-09-25 23:59"]
+  comment: Co-located with ACSAC 2026
+  date: December 7
+  place: Los Angeles, California
+  tags: [SEC, PRIV, CRYPTO, SHOP, OTHERS]
+
