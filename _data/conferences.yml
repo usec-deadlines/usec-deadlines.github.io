@@ -1,5 +1,16 @@
 # Usable Security and HCI
 
+- name: SOUPS
+  description: Symposium on Usable Privacy and Security
+  year: 2027
+  link: https://www.usenix.org/conference/soups2027
+  dblp: https://dblp.org/db/conf/soups/index.html
+  deadline: ["2027-02-25 23:59"]
+  comment: Paper registration required (1 week before deadline AoE).
+  date: August 8-10
+  place: Denver, CO, USA
+  tags: [SEC, PRIV, CONF, CORE-A, USEC]
+  
 - name: CHI
   description: ACM CHI Conference on Human Factors in Computing Systems
   year: 2027
